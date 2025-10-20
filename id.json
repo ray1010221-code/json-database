@@ -1,7 +1,0 @@
-{
-    "ddl_Area":"空品區ID，例如北部空品區",
-    "ddl_County":"縣市ID，例如宜蘭縣",
-    "ddl_Site":"測站ID，例如冬山",
-    "AVPM25":"pm2.5 ID",
-    "AQI":"aqi ID"
-}
